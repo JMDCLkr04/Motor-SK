@@ -25,6 +25,8 @@ import urllib.request
 
 from PIL import Image, ImageDraw
 
+import utils.transport
+import utils.session
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, "tools", "icons_cache")
 OUT_PNG = os.path.join(ROOT, "src", "ui", "kit", "icons_atlas.png")
